@@ -58,6 +58,9 @@ _Have a great one? [Contribute it](CONTRIBUTING.md)._
   LLM-first SEO and GEO audits with script-backed evidence and prioritized fixes.
   `CC ✅ · CX ✅ · OC ❔` [Source](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) ·
   [Review](https://skillcannon.ai/skills/agentic-seo-skill)
+- **[NotFair](https://github.com/nowork-studio/NotFair)** — Open-source skills for SEO, GEO,
+  and paid ads, with Google Ads, Meta Ads, Search Console, and GA4 MCP servers for live data.
+  `CC ✅ · CX ❔ · OC ❔` [Source](https://github.com/nowork-studio/NotFair)
 
 ## Operations
 
