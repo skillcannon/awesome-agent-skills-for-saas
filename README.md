@@ -65,6 +65,10 @@ _Have a great one? [Contribute it](CONTRIBUTING.md)._
   agent to build production-ready n8n workflows via the n8n-mcp server.
   `CC ✅ · CX ⚠️ · OC ⚠️` [Source](https://github.com/czlonkowski/n8n-skills) ·
   [Review](https://skillcannon.ai/skills/n8n-skills)
+- **[Xquik X Data Skill](https://skillcannon.ai/skills)** - API and MCP workflows for SaaS
+  teams that monitor X data, run bulk extractions, download media, and send webhooks.
+  `CC ❔ · CX ✅ · OC ❔` [Source](https://github.com/Xquik-dev/x-twitter-scraper) ·
+  [Review](https://skillcannon.ai/skills)
 
 ## Contributing
 
