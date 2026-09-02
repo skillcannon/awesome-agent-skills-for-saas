@@ -58,6 +58,7 @@ _Have a great one? [Contribute it](CONTRIBUTING.md)._
   LLM-first SEO and GEO audits with script-backed evidence and prioritized fixes.
   `CC ✅ · CX ✅ · OC ❔` [Source](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) ·
   [Review](https://skillcannon.ai/skills/agentic-seo-skill)
+- **[BulkPublish Social Media Content Skills](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills)** — 24 reusable skills for AI-agent social planning, review, scheduling, publishing, and analytics through BulkPublish. `CC ❔ · CX ❔ · OC ❔` [Source](https://github.com/azeemkafridi/bulkpublish-api) · [Review](https://app.bulkpublish.com/docs)
 
 ## Operations
 
