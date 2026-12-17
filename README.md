@@ -54,6 +54,8 @@ _Have a great one? [Contribute it](CONTRIBUTING.md)._
 
 ## Marketing
 
+- **[FairValid Email Verification](https://github.com/moonlitnayeem/fairvalid-ai/blob/main/skills/email-verification/SKILL.md)** — Verify user-provided email lists and inspect job results through an authorized hosted FairValid connection. `CC ❔ · CX ❔ · OC ❔` [Source](https://github.com/moonlitnayeem/fairvalid-ai) · [Review](https://skillcannon.ai/skills)
+
 - **[Agentic SEO Skill](https://skillcannon.ai/skills/agentic-seo-skill)** — Deterministic,
   LLM-first SEO and GEO audits with script-backed evidence and prioritized fixes.
   `CC ✅ · CX ✅ · OC ❔` [Source](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) ·
